@@ -1,0 +1,10 @@
+Welcome!
+
+####05-20-15
+- Pair programming with Erik on permalinks. We change the structure of LINE docs in the index, storing refs and regions in separate fields so they can be merged later along with those from skimmers.
+ - Negligible performance impact.
+ - Needs refactoring. [commit](https://github.com/pelmers/dxr/commit/febd32f34ce0bbdf010a0f2a69264c8f5be5a6fd)
+- One on one with Erik:
+ - How am I doing?
+ - What's in my way?
+ - What am I interested in doing?
