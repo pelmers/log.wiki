@@ -1,4 +1,6 @@
 Welcome!
+####05-22-15
+- Found that with the change to line storage, implementing request-time skimming was very simple.
 
 ####05-21-15
 - Presentation by Kate: checklists, one-on-ones, office map
