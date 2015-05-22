@@ -1,5 +1,10 @@
 Welcome!
 
+####05-21-15
+- Pair programming with Erik
+ - Reorganize the way ES stores lines: keep EOL characters
+ - Scrap the last branch so we can rewrite the dirty parts cleanly
+
 ####05-20-15
 - Pair programming with Erik on permalinks. We change the structure of LINE docs in the index, storing refs and regions in separate fields so they can be merged later along with those from skimmers.
  - Negligible performance impact.
