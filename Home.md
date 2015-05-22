@@ -1,6 +1,7 @@
 Welcome!
 
 ####05-21-15
+- Presentation by Kate: checklists, one-on-ones, office map
 - Pair programming with Erik
  - Reorganize the way ES stores lines: keep EOL characters
  - Scrap the last branch so we can rewrite the dirty parts cleanly
