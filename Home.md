@@ -2,6 +2,7 @@ Welcome!
 ####05-22-15
 - Found that with the change to line storage, implementing request-time skimming was very simple.
 - Got all the tests passing again and started designing a better VCS integration.
+- Make Git finding tracked files method 20 times faster.
 
 ####05-21-15
 - Presentation by Kate: checklists, one-on-ones, office map
