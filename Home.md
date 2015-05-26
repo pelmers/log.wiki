@@ -3,6 +3,7 @@ Welcome!
 - Move url-based things into omniglot.
 - Write tests for Git and Mercurial VCS.
 - Stop using MercurialApi since that makes us a "derived work".
+- Update the permalink based on highlighted regions.
 
 ####05-22-15
 - Found that with the change to line storage, implementing request-time skimming was very simple.
