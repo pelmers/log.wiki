@@ -1,6 +1,7 @@
 Welcome!
 ####05-26-15
 - Move url-based things into omniglot.
+- Write tests for Git and Mercurial VCS.
 
 ####05-22-15
 - Found that with the change to line storage, implementing request-time skimming was very simple.
