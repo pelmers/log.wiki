@@ -1,7 +1,7 @@
 Welcome!
 ####05-27-15
 - Work on the [PR](https://github.com/mozilla/dxr/pull/419): fix style nits, create VCS manager.
-- Chase CommandServer slowness.
+- Chase CommandServer slowness. Write a Mercurial extension.
 - Build and index mozilla-central.
 
 ####05-26-15
