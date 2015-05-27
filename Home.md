@@ -1,4 +1,8 @@
 Welcome!
+####05-27-15
+- Work on the [PR](https://github.com/mozilla/dxr/pull/419): fix style nits, create VCS manager.
+- Build and index mozilla-central.
+
 ####05-26-15
 - Move url-based things into omniglot.
 - Write tests for Git and Mercurial VCS.
