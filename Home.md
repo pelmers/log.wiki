@@ -1,4 +1,9 @@
 Welcome!
+####05-28-15
+- Try out permalinks on a build of mozilla-central. [Image](http://imgur.com/6UrI0BO)
+- Disable binary results in searches. [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1166549)
+- Resolve license issues about using Mercurial extension.
+
 ####05-27-15
 - Work on the [PR](https://github.com/mozilla/dxr/pull/419): fix style nits, create VCS manager.
 - Chase CommandServer slowness. Write a Mercurial extension.
