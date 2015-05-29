@@ -1,10 +1,13 @@
 Welcome!
+####05-29-15
+- Mess around some more with 419. Getting close?
+
 ####05-28-15
 - Try out permalinks on a build of mozilla-central. [Image](http://imgur.com/6UrI0BO)
 - Disable binary results in searches. [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1166549)
 - Resolve license issues about using Mercurial extension.
 - Begin figuring out what to do for [842547](https://bugzilla.mozilla.org/show_bug.cgi?id=842547)
-- Investigate [1136210](https://bugzilla.mozilla.org/show_bug.cgi?id=1136210). Seems fixed by pull 419.
+- Investigate [1136210](https://bugzilla.mozilla.org/show_bug.cgi?id=1136210). Could be fixed by pull 419.
 
 ####05-27-15
 - Work on the [PR](https://github.com/mozilla/dxr/pull/419): fix style nits, create VCS manager.
