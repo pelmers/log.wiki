@@ -4,7 +4,7 @@ Welcome!
 - Disable binary results in searches. [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1166549)
 - Resolve license issues about using Mercurial extension.
 - Begin figuring out what to do for [842547](https://bugzilla.mozilla.org/show_bug.cgi?id=842547)
-- Investigate [1136210]https://bugzilla.mozilla.org/show_bug.cgi?id=1136210. Seems fixed by pull 419.
+- Investigate [1136210](https://bugzilla.mozilla.org/show_bug.cgi?id=1136210). Seems fixed by pull 419.
 
 ####05-27-15
 - Work on the [PR](https://github.com/mozilla/dxr/pull/419): fix style nits, create VCS manager.
