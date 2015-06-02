@@ -3,6 +3,7 @@ Welcome!
 - Help nrc with moving to save API. [PR](https://github.com/rust-lang/rust/pull/25966)
 - Look at generated files (842547) and omniglot crash (1136210) bugs.
 - Make a small patch to 419.
+- Consider attaching some kind of data-href scheme to links for updating on line number for [1007293](https://bugzilla.mozilla.org/show_bug.cgi?id=1007293)
 - Begin result mixing work on branch es_mixing. https://wiki.mozilla.org/DXR_Result_Mixing
 - #foxyeah
 
