@@ -1,4 +1,7 @@
 Welcome!
+####06-02-15
+- Help nrc with moving to save API. [PR](https://github.com/rust-lang/rust/pull/25966)
+
 ####06-01-15
 - Meetings.
 - Tackle [970405](https://bugzilla.mozilla.org/show_bug.cgi?id=970405).
