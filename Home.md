@@ -3,6 +3,7 @@ Welcome!
 - Meetings.
 - Tackle [970405](https://bugzilla.mozilla.org/show_bug.cgi?id=970405).
 - Continue review on 419.
+- Talk to nrc about working on Rust's analysis api.
 
 ####05-29-15
 - Mess around some more with 419. Getting close?
