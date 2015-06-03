@@ -2,7 +2,7 @@ Welcome!
 ####06-03-15
 - Discuss projects with Erik: decide to work on [result mixing](https://wiki.mozilla.org/DXR_Result_Mixing).
 - Potential MXR blockers left: js|jsm search (several ways to fix this), XBL and IDL highlighting.
-- More nits to fix on 419. Move permalinks to a skimmer at request time.
+- More nits fixed on 419. Move permalinks to a skimmer at request time.
 
 ####06-02-15
 - Help nrc with moving to save API. [PR](https://github.com/rust-lang/rust/pull/25966)
