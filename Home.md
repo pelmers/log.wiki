@@ -1,10 +1,14 @@
 Welcome!
+####06-03-15
+- Discuss projects with Erik: decide to work on [result mixing](https://wiki.mozilla.org/DXR_Result_Mixing).
+- Potential MXR blockers left: js|jsm search (several ways to fix this), XBL and IDL highlighting.
+
 ####06-02-15
 - Help nrc with moving to save API. [PR](https://github.com/rust-lang/rust/pull/25966)
 - Look at generated files (842547) and omniglot crash (1136210) bugs.
 - Make a small patch to 419.
 - Consider attaching some kind of data-href scheme to links for updating on line number for [1007293](https://bugzilla.mozilla.org/show_bug.cgi?id=1007293)
-- Begin result mixing work on branch es_mixing. https://wiki.mozilla.org/DXR_Result_Mixing
+- Begin result mixing work on branch es_mixing.
 - #foxyeah
 
 ####06-01-15
