@@ -1,4 +1,9 @@
 Welcome!
+####06-04-15
+- Enjoy the beautiful view from SF.
+- Tease result mixing. [image](http://i.imgur.com/Fym13l3.png)
+- Work on a number of related things: path highlighting, showing folders as well as files, folding sections
+
 ####06-03-15
 - Discuss projects with Erik: decide to work on [result mixing](https://wiki.mozilla.org/DXR_Result_Mixing).
 - Potential MXR blockers left: js|jsm search (several ways to fix this), XBL and IDL highlighting.
