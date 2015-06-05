@@ -1,4 +1,9 @@
 Welcome!
+####06-05-15
+- Thing about result mixing design.
+- Continue permalinks.
+- Keep whacking at the todos.
+
 ####06-04-15
 - Enjoy the beautiful view from SF.
 - Tease result mixing. [image](http://i.imgur.com/Fym13l3.png)
