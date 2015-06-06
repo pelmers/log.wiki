@@ -1,7 +1,7 @@
 Welcome!
 ####06-05-15
 - Thing about result mixing design.
-- Continue permalinks.
+- Continue permalinks. r+!
 - Keep whacking at the todos.
 
 ####06-04-15
