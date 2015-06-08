@@ -1,4 +1,11 @@
 Welcome!
+####06-08-15
+- Merge in permalinks.
+- Merge in binary file searching.
+- Fix document title updating.
+- Show off my lack of design skill. Go back to the drawing board on result mixing.
+- Realize that id/ref search is a necessary prerequisite. [ref](https://wiki.mozilla.org/DXR_Query_Language_Refresh)
+
 ####06-05-15
 - Thing about result mixing design.
 - Continue permalinks. r+!
