@@ -1,7 +1,9 @@
 Welcome!
 ####06-09-15
-- Mess around with docker dxr-es to fix packaging issues. https://github.com/klibby/dxr-docker
+- Mess around with docker dxr-es to fix packaging issues and submit a patch. https://github.com/klibby/dxr-docker
 - Respond to comments on ids and refs.
+- Talk with Erik about the plan for Whistler.
+- Result mixing: take 3.
 
 ####06-08-15
 - Ref and id filters (428)
