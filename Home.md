@@ -1,5 +1,8 @@
 Welcome!
 ####06-08-15
+- Ref and id filters (428)
+
+####06-08-15
 - Merge in permalinks.
 - Merge in binary file searching.
 - Fix document title updating.
