@@ -1,5 +1,6 @@
 Welcome!
 ####06-12-15
+- Go through some design crisis.
 - Index moz-central locally.
 
 ####06-10-15, 06-11-15
