@@ -1,4 +1,7 @@
 Welcome!
+####06-12-15
+- Index moz-central locally.
+
 ####06-10-15, 06-11-15
 - Forget to make log entries. Forget to index moz-central overnight.
 - Continue work on result mixing. The plan: http://picpaste.com/pics/promoted_results-cyMa3FjS.1434122099.png
