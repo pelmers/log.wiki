@@ -1,4 +1,8 @@
 Welcome!
+####06-15-15
+- Land the patch to fix previous_revisions. Hopefully will update dxr.allizom soon!
+- Chase down bugs in the c++ extension for caller extents.
+
 ####06-12-15
 - Go through some design crisis.
 - Index moz-central locally.
