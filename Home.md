@@ -1,4 +1,6 @@
 Welcome!
+####06-16-15
+- Discuss how to handle the vcs stuff over slow NFS
 ####06-15-15
 - Land the patch to fix previous_revisions. Hopefully will update dxr.allizom soon!
 - Chase down bugs in the c++ extension for caller extents.
