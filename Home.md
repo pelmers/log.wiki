@@ -1,4 +1,9 @@
 Welcome!
+####06-16-16
+- Land a patch to fix allizom slowness.
+- Work on search page unification.
+- Whistler hype!
+
 ####06-16-15
 - Discuss how to handle the vcs stuff over slow NFS
 
