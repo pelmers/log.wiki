@@ -1,5 +1,9 @@
 Welcome!
-####06-17-16
+####06-18-15
+- Land patch to allow stopping tests for interaction.
+- Make a Firefox addon! [Tab Origin](https://addons.mozilla.org/en-US/firefox/addon/tab-origin/)
+
+####06-17-15
 - Land a patch to fix allizom slowness.
 - Work on search page unification.
 - Whistler hype!
