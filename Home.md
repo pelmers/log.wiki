@@ -1,4 +1,8 @@
 Welcome!
+####06-30-15
+- Review [445](https://github.com/mozilla/dxr/pull/445), adding a search for qualified names without the parameter list.
+- Submit [some](https://github.com/mozilla/dxr/pull/442) [pull](https://github.com/mozilla/dxr/pull/443) [requests](https://github.com/mozilla/dxr/pull/444). One of these is path promotion; yay!
+
 ####06-29-15
 - r+ direct search for path matches.
 - Wrangle with the ES dis max syntax.
