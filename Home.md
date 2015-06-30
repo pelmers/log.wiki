@@ -1,4 +1,10 @@
 Welcome!
+####06-29-15
+- r+ direct search for path matches.
+- Wrangle with the ES dis max syntax.
+- Propose PR for fixing 404 on trailing slash.
+- Propose PR for fixing 404 on git permalinks.
+
 ####06-18-15
 - Land patch to allow stopping tests for interaction.
 - Make a Firefox addon! [Tab Origin](https://addons.mozilla.org/en-US/firefox/addon/tab-origin/)
