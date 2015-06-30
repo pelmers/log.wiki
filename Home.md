@@ -4,6 +4,7 @@ Welcome!
 - Wrangle with the ES dis max syntax.
 - Propose PR for fixing 404 on trailing slash.
 - Propose PR for fixing 404 on git permalinks.
+- Publish [an addon](https://addons.mozilla.org/en-US/firefox/addon/mxr-to-dxr/).
 
 ####06-18-15
 - Land patch to allow stopping tests for interaction.
