@@ -1,4 +1,9 @@
 Welcome!
+####07-01-15
+- Oh look, Q3!
+- 1:1 with Erik.
+- Submit some more pull requests.
+
 ####06-30-15
 - Review [445](https://github.com/mozilla/dxr/pull/445), adding a search for qualified names without the parameter list.
 - Submit [some](https://github.com/mozilla/dxr/pull/442) [pull](https://github.com/mozilla/dxr/pull/443) [requests](https://github.com/mozilla/dxr/pull/444). One of these is path promotion; yay!
