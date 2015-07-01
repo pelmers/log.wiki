@@ -3,6 +3,7 @@ Welcome!
 - Oh look, Q3!
 - 1:1 with Erik.
 - Submit some more pull requests.
+- Invade all the channels. Overall feels like xpidl is more useful than webidl. Hopefully the work on xpidl will lead into a clean webidl plugin later on.
 
 ####06-30-15
 - Review [445](https://github.com/mozilla/dxr/pull/445), adding a search for qualified names without the parameter list.
