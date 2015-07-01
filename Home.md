@@ -2,7 +2,7 @@ Welcome!
 ####07-01-15
 - Oh look, Q3!
 - 1:1 with Erik.
-- Submit some more pull requests.
+- Submit some [more](https://github.com/mozilla/dxr/pull/446) [pull](https://github.com/mozilla/dxr/pull/447) [requests](https://github.com/mozilla/dxr/pull/448).
 - Invade all the channels. Overall feels like xpidl is more useful than webidl. Hopefully the work on xpidl will lead into a clean webidl plugin later on.
 
 ####06-30-15
