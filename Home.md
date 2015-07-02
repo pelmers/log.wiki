@@ -1,4 +1,7 @@
 Welcome!
+####07-02-15
+- Hand out some r+.
+
 ####07-01-15
 - Oh look, Q3!
 - 1:1 with Erik.
