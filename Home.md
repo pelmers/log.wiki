@@ -1,6 +1,7 @@
 Welcome!
 ####07-02-15
 - Hand out some r+.
+- Read up on XPIDL docs.
 
 ####07-01-15
 - Oh look, Q3!
