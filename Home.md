@@ -1,4 +1,9 @@
 Welcome!
+####07-06-15
+- Set up xpidl indexing, consider what the plugin should do:
+ - Links to generated files
+ - Links to included files
+
 ####07-02-15
 - Hand out some r+.
 - Read up on XPIDL docs.
