@@ -1,4 +1,8 @@
 Welcome!
+####07-07-15
+- xpidl [Teaser](http://i.imgur.com/LLLkPqb.png)
+- Review Erik's work on speeding up indexing.
+
 ####07-06-15
 - Set up xpidl indexing, consider what the plugin should do:
  - Links to generated files
