@@ -1,4 +1,7 @@
 Welcome!
+####07-08-15
+- Continue hacking at xpidl. Consider what to do about renovating xpidl.py.
+
 ####07-07-15
 - xpidl [Teaser](http://i.imgur.com/LLLkPqb.png)
 - Review Erik's work on speeding up indexing.
