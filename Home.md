@@ -1,4 +1,10 @@
 Welcome!
+####07-10-15
+- Ping jorendorff about adding a setup.py to xpidl in moz-central.
+
+####07-09-15
+- Add needles and filters to xpidl.
+
 ####07-08-15
 - Continue hacking at xpidl. Consider what to do about renovating xpidl.py.
 
