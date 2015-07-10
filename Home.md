@@ -1,6 +1,8 @@
 Welcome!
 ####07-10-15
 - Ping jorendorff about adding a setup.py to xpidl in moz-central.
+- Respond to comments on PR 446.
+- Merge in PR 447s and 452.
 
 ####07-09-15
 - Add needles and filters to xpidl.
