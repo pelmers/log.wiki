@@ -1,4 +1,9 @@
 Welcome!
+####07-13-15
+- r+ on my first moz-central patch! https://bugzilla.mozilla.org/show_bug.cgi?id=1183291
+- Mirror xpidl into its own [repository](https://github.com/pelmers/xpidl)
+- Work on PRs for blame link syncing and path promotion.
+
 ####07-10-15
 - Ping jorendorff about adding a setup.py to xpidl in moz-central.
 - Respond to comments on PR 446.
