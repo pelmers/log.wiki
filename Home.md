@@ -2,6 +2,8 @@ Welcome!
 ####07-14-15
 - Start thinking about my final presentation, July 30.
 - Respond to comments on [path promotion](https://github.com/mozilla/dxr/pull/443).
+- Fix up [union_only](https://github.com/mozilla/dxr/pull/446).
+- File bug on [scrolling causing requests](https://bugzilla.mozilla.org/show_bug.cgi?id=1183885)
 
 ####07-13-15
 - r+ on my first moz-central patch! https://bugzilla.mozilla.org/show_bug.cgi?id=1183291
