@@ -1,4 +1,8 @@
 Welcome!
+####07-14-15
+- Start thinking about my final presentation, July 30.
+- Respond to comments on [path promotion](https://github.com/mozilla/dxr/pull/443).
+
 ####07-13-15
 - r+ on my first moz-central patch! https://bugzilla.mozilla.org/show_bug.cgi?id=1183291
 - Mirror xpidl into its own [repository](https://github.com/pelmers/xpidl)
