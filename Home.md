@@ -1,4 +1,10 @@
 Welcome!
+####07-15-15
+- Write some test for xpidl, clean up the commit history.
+- Respond to comments on path promotion and sync links.
+- Land union_only filters.
+- Land 1183291. https://hg.mozilla.org/mozilla-central/rev/dd182d196f14
+
 ####07-14-15
 - Start thinking about my final presentation, July 30.
 - Respond to comments on [path promotion](https://github.com/mozilla/dxr/pull/443).
