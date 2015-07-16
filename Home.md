@@ -1,4 +1,10 @@
 Welcome!
+####07-16-15
+- Fix the failing tests for promoted paths.
+- Submit [xpidl support](https://github.com/mozilla/dxr/pull/456).
+- Watch intern presentations.
+- Be [active on Bugzilla](https://bugzilla.mozilla.org/page.cgi?id=user_activity.html&action=run&who=peter.elmers%40yahoo.com&from=2015-07-16&to=2015-07-16&group=when).
+
 ####07-15-15
 - Write some test for xpidl, clean up the commit history.
 - Respond to comments on path promotion and sync links.
