@@ -1,4 +1,9 @@
 Welcome!
+####07-17-15
+- Work on comments for xpidl support.
+- Use flexbox on search results page, thanks Mythmon.
+- Present MXR to DXR at Beer and Tell.
+
 ####07-16-15
 - Fix the failing tests for promoted paths.
 - Submit [xpidl support](https://github.com/mozilla/dxr/pull/456).
