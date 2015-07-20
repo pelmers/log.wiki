@@ -6,6 +6,10 @@ Welcome!
 - Work on bug [1181772](https://bugzilla.mozilla.org/show_bug.cgi?id=1181772).
 - Consider bug [1184747](https://bugzilla.mozilla.org/show_bug.cgi?id=1184747).
 
+####07-20-15
+- Play with ElasticSearch in a docker, run dxr indexing natively on OSX.
+- Start outlining presentation.
+
 ####07-17-15
 - Work on comments for xpidl support.
 - Use flexbox on search results page, thanks Mythmon.
