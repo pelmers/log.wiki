@@ -9,7 +9,7 @@ Welcome!
 ####07-21-15
 - Start making slides for the presentation.
 - File [permalink keyboard shortcut](https://bugzilla.mozilla.org/show_bug.cgi?id=1186223).
-- Submit [PR](https://github.com/mozilla/dxr/pull/458) [symlinks in search results](https://bugzilla.mozilla.org/show_bug.cgi?id=1185687).
+- Submit [PR](https://github.com/mozilla/dxr/pull/458) for [symlinks in search results](https://bugzilla.mozilla.org/show_bug.cgi?id=1185687).
 
 ####07-20-15
 - Play with ElasticSearch in a docker, run dxr indexing natively on OSX.
