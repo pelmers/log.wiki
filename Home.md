@@ -6,6 +6,11 @@ Welcome!
 - Work on bug [1181772](https://bugzilla.mozilla.org/show_bug.cgi?id=1181772).
 - Consider bug [1184747](https://bugzilla.mozilla.org/show_bug.cgi?id=1184747).
 
+####07-21-15
+- Start making slides for the presentation.
+- File [permalink keyboard shortcut](https://bugzilla.mozilla.org/show_bug.cgi?id=1186223).
+- Submit [PR](https://github.com/mozilla/dxr/pull/458) [symlinks in search results](https://bugzilla.mozilla.org/show_bug.cgi?id=1185687).
+
 ####07-20-15
 - Play with ElasticSearch in a docker, run dxr indexing natively on OSX.
 - Start outlining presentation: https://etherpad.mozilla.org/Adb3luXRVO.
