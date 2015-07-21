@@ -8,7 +8,9 @@ Welcome!
 
 ####07-20-15
 - Play with ElasticSearch in a docker, run dxr indexing natively on OSX.
-- Start outlining presentation.
+- Start outlining presentation: https://etherpad.mozilla.org/Adb3luXRVO.
+- Submit a new fix for issue 3924 on hglib. https://selenic.com/pipermail/mercurial-devel/2015-July/072165.html
+- File a bug on symlink duplication in search results. https://bugzilla.mozilla.org/show_bug.cgi?id=1185687
 
 ####07-17-15
 - Work on comments for xpidl support.
