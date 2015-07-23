@@ -6,6 +6,13 @@ Welcome!
 - Work on bug [1181772](https://bugzilla.mozilla.org/show_bug.cgi?id=1181772).
 - Consider bug [1184747](https://bugzilla.mozilla.org/show_bug.cgi?id=1184747).
 
+####07-23-15
+- Address [fallout on mozilla-central](https://bugzilla.mozilla.org/show_bug.cgi?id=1186896)
+
+####07-22-15
+- Index mozilla-central on OS X natively.
+- Continue working on presentation.
+
 ####07-21-15
 - Start making slides for the presentation.
 - File [permalink keyboard shortcut](https://bugzilla.mozilla.org/show_bug.cgi?id=1186223).
