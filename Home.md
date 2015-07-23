@@ -8,6 +8,9 @@ Welcome!
 
 ####07-23-15
 - Address [fallout on mozilla-central](https://bugzilla.mozilla.org/show_bug.cgi?id=1186896)
+- Respond to comments on hglib patch. https://selenic.com/pipermail/mercurial-devel/2015-July/072216.html
+- Review Erik's [optimized ref menus](https://github.com/mozilla/dxr/pull/453)
+- Record short screencast for presentation.
 
 ####07-22-15
 - Index mozilla-central on OS X natively.
