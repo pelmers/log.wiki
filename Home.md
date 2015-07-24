@@ -6,6 +6,10 @@ Welcome!
 - Work on bug [1181772](https://bugzilla.mozilla.org/show_bug.cgi?id=1181772).
 - Consider bug [1184747](https://bugzilla.mozilla.org/show_bug.cgi?id=1184747).
 
+####07-24-15
+- Soaked up wise presentation advice from the kitchen.
+- Added some extra functionality to DXR Python plugin.
+
 ####07-23-15
 - Address [fallout on mozilla-central](https://bugzilla.mozilla.org/show_bug.cgi?id=1186896)
 - Respond to comments on hglib patch. https://selenic.com/pipermail/mercurial-devel/2015-July/072216.html
