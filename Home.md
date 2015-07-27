@@ -10,6 +10,7 @@ Welcome!
 - Submit updates to Python plugin refs. https://github.com/mozilla/dxr/pull/459
 - Practice presentation, adjust timings.
 - Get the okay from ehsan to borrow his quote.
+- [checkin-needed](https://bugzilla.mozilla.org/show_bug.cgi?id=1186896)
 
 ####07-24-15
 - Soaked up wise presentation advice from the kitchen.
