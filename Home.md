@@ -6,6 +6,11 @@ Welcome!
 - Work on bug [1181772](https://bugzilla.mozilla.org/show_bug.cgi?id=1181772).
 - Consider bug [1184747](https://bugzilla.mozilla.org/show_bug.cgi?id=1184747).
 
+####07-27-15
+- Submit updates to Python plugin refs. https://github.com/mozilla/dxr/pull/459
+- Practice presentation, adjust timings.
+- Get the okay from ehsan to borrow his quote.
+
 ####07-24-15
 - Soaked up wise presentation advice from the kitchen.
 - Added some extra functionality to DXR Python plugin.
