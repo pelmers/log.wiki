@@ -6,6 +6,10 @@ Welcome!
 - Work on bug [1181772](https://bugzilla.mozilla.org/show_bug.cgi?id=1181772).
 - Consider bug [1184747](https://bugzilla.mozilla.org/show_bug.cgi?id=1184747).
 
+####07-28-15
+- Bomb fx-team, release, dev-webdev, dev-platform lists.
+- Respond to PR reviews.
+
 ####07-27-15
 - Submit updates to Python plugin refs. https://github.com/mozilla/dxr/pull/459
 - Practice presentation, adjust timings.
