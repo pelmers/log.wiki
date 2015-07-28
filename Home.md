@@ -9,6 +9,7 @@ Welcome!
 ####07-28-15
 - Bomb fx-team, release, dev-webdev, dev-platform lists.
 - Respond to PR reviews.
+- Land uuid fix. https://hg.mozilla.org/mozilla-central/rev/992a26539e87
 
 ####07-27-15
 - Submit updates to Python plugin refs. https://github.com/mozilla/dxr/pull/459
