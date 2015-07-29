@@ -6,6 +6,11 @@ Welcome!
 - Work on bug [1181772](https://bugzilla.mozilla.org/show_bug.cgi?id=1181772).
 - Consider bug [1184747](https://bugzilla.mozilla.org/show_bug.cgi?id=1184747).
 
+####07-29-15
+- Respond to review on path promotion.
+- r+ on hglib patch. https://selenic.com/pipermail/mercurial-devel/2015-July/072268.html
+- Remove case sensitivity checkbox. https://github.com/mozilla/dxr/pull/460
+
 ####07-28-15
 - Bomb fx-team, release, dev-webdev, dev-platform lists.
 - Respond to PR reviews.
