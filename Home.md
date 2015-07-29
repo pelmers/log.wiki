@@ -2,9 +2,6 @@ Welcome!
 ###TODO
 - Finish xpidls and land it.
 - Finish path promotions and land it.
-- ~~Outline and title final presentation, list on Mana and AirMo.~~
-- Work on bug [1181772](https://bugzilla.mozilla.org/show_bug.cgi?id=1181772).
-- Consider bug [1184747](https://bugzilla.mozilla.org/show_bug.cgi?id=1184747).
 
 ####07-29-15
 - Respond to review on path promotion.
