@@ -6,6 +6,7 @@ Welcome!
 ####07-31-15
 - Respond to all the pull request reviews.
 - Make es_index per tree. https://github.com/mozilla/dxr/pull/462
+- Move back to upstream hglib. https://github.com/mozilla/dxr/pull/461
 - Look into adding a description field to folder browsing.
 - File bug to add a contribute.json.
 
