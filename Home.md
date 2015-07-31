@@ -2,7 +2,10 @@ Welcome!
 ###TODO
 - Finish xpidls and land it.
 - Finish path promotions and land it.
-- Make es_index a per-tree setting.
+
+####07-31-15
+- Respond to all the pull requests.
+- Make es_index per tree. https://github.com/mozilla/dxr/pull/462
 
 ####07-30-15
 - [DXR: the new_one](https://air.mozilla.org/peter-elmers-dxf-the-new-one/)
