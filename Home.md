@@ -4,7 +4,7 @@ Welcome!
 - Finish path promotions and land it.
 
 ####07-31-15
-- Respond to all the pull requests.
+- Respond to all the pull request reviews.
 - Make es_index per tree. https://github.com/mozilla/dxr/pull/462
 
 ####07-30-15
