@@ -7,6 +7,7 @@ Welcome!
 - Respond to all the pull request reviews.
 - Make es_index per tree. https://github.com/mozilla/dxr/pull/462
 - Look into adding a description field to folder browsing.
+- File bug to add a contribute.json.
 
 ####07-30-15
 - [DXR: the new_one](https://air.mozilla.org/peter-elmers-dxf-the-new-one/)
