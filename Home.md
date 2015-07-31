@@ -2,6 +2,7 @@ Welcome!
 ###TODO
 - Finish xpidls and land it.
 - Finish path promotions and land it.
+- Make es_index a per-tree setting.
 
 ####07-29-15
 - Respond to review on path promotion.
