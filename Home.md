@@ -4,6 +4,9 @@ Welcome!
 - Finish path promotions and land it.
 - Make es_index a per-tree setting.
 
+####07-30-15
+- [DXR: the new_one](https://air.mozilla.org/peter-elmers-dxf-the-new-one/)
+
 ####07-29-15
 - Respond to review on path promotion.
 - r+ on hglib patch. https://selenic.com/pipermail/mercurial-devel/2015-July/072268.html
