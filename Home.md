@@ -3,6 +3,10 @@ Welcome!
 - Finish xpidls and land it.
 - Finish path promotions and land it.
 
+####08-03-15
+- Begin landing my pile of PRs.
+- Work on a search-by-syntax feature. Description: https://github.com/pelmers/log/blob/master/static/search-by-color.wav?raw=true
+
 ####07-31-15
 - Respond to all the pull request reviews.
 - Make es_index per tree. https://github.com/mozilla/dxr/pull/462
