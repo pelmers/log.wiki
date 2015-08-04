@@ -3,6 +3,11 @@ Welcome!
 - Finish xpidls and land it.
 - Finish path promotions and land it.
 
+####08-04-15
+- Try my hand at optimized-refs refactoring
+- Internship interview
+- Start on a description column, like MXR's
+
 ####08-03-15
 - Begin landing my pile of PRs.
 - Work on a search-by-syntax feature. Description: https://github.com/pelmers/log/blob/master/static/search-by-color.wav?raw=true
