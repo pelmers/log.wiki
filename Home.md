@@ -3,6 +3,9 @@ Welcome!
 - Finish xpidls and land it.
 - Finish path promotions and land it.
 
+####08-05-15
+- Land hglib upgrade, no symlinks in search results.
+
 ####08-04-15
 - Try my hand at optimized-refs refactoring
 - Internship interview
