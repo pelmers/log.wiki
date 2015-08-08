@@ -1,7 +1,9 @@
 Welcome!
 ###TODO
-- Finish xpidls and land it.
 - Finish path promotions and land it.
+
+####08-07-15
+- Good byes!
 
 ####08-06-15
 - Play with markup for path promotions.
